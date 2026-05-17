@@ -1,0 +1,12 @@
+{
+  "txt": {
+    "broken.example": [
+      "v=spf1 +all"
+    ],
+    "_dmarc.broken.example": [
+      "v=DMARC1; p=none"
+    ]
+  },
+  "mx": {},
+  "a": {}
+}

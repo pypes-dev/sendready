@@ -1,0 +1,31 @@
+{
+  "txt": {
+    "gethiringfunnel.com": [
+      "v=spf1 include:_spf.google.com -all"
+    ],
+    "_spf.google.com": [
+      "v=spf1 ip4:35.190.247.0/24 ip4:64.233.160.0/19 -all"
+    ],
+    "google._domainkey.gethiringfunnel.com": [
+      "v=DKIM1; k=rsa; p=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    ],
+    "_dmarc.gethiringfunnel.com": [
+      "v=DMARC1; p=reject; rua=mailto:dmarc@gethiringfunnel.com; adkim=s; aspf=s"
+    ],
+    "_mta-sts.gethiringfunnel.com": [
+      "v=STSv1; id=20260516"
+    ],
+    "_smtp._tls.gethiringfunnel.com": [
+      "v=TLSRPTv1; rua=mailto:tlsrpt@gethiringfunnel.com"
+    ],
+    "default._bimi.gethiringfunnel.com": [
+      "v=BIMI1; l=https://gethiringfunnel.com/logo.svg"
+    ]
+  },
+  "mx": {
+    "gethiringfunnel.com": [
+      "aspmx.l.google.com"
+    ]
+  },
+  "a": {}
+}
